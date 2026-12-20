@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#111827">
+<meta name="theme-color" content="#0b1930">
 <title>MJ FOOD PROCESSING | Enterprise Command Centre</title>
 <style>
 :root{--bg:#f3f5f8;--panel:#fff;--ink:#172033;--muted:#6b7280;--line:#e5e9f0;--nav:#111827;--nav2:#1f2937;--accent:#d97706;--accent2:#f59e0b;--green:#16835d;--red:#c2413b;--blue:#2563eb;--shadow:0 8px 24px rgba(15,23,42,.06)}
@@ -11,6 +11,59 @@
 @media(max-width:1050px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.content{padding:22px 18px}}
 @media(max-width:700px){.sidebar{transform:translateX(-100%);width:275px}.sidebar.open{transform:translateX(0)}.main{margin-left:0;width:100%}.menu-toggle{display:inline-block}.mobile-overlay.show{display:block;position:fixed;inset:0;background:#0006;z-index:15}.topbar{padding:0 14px}.content{padding:19px 13px 40px}.page-head{flex-direction:column}.grid,.grid.two,.grid.three{grid-template-columns:1fr 1fr}.top-title{font-size:12px}.crumb{display:none}.status-pill{display:none}}
 @media(max-width:430px){.grid,.grid.two,.grid.three{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.form-grid .wide{grid-column:auto}.metric-value{font-size:22px}}
+
+/* MJ premium navy-and-gold visual identity */
+:root{--bg:#e9edf3;--panel:#fff;--ink:#17243a;--muted:#66748a;--line:#dce3ec;--nav:#0b1930;--nav2:#142b4a;--accent:#bd8730;--accent2:#e3b65f;--shadow:0 10px 28px rgba(7,22,43,.09)}
+body{background:linear-gradient(135deg,#0d1d35 0%,#142b49 34%,#e9edf3 34%,#e9edf3 100%)}
+.sidebar{background:linear-gradient(180deg,#0a172c 0%,#102542 55%,#142e50 100%);border-right:1px solid rgba(227,182,95,.32);box-shadow:8px 0 28px rgba(4,13,28,.18)}
+.brand{border-bottom:1px solid rgba(227,182,95,.28);padding-bottom:24px}
+.brand-mark{background:linear-gradient(145deg,#f5d58a 0%,#d5a348 48%,#95651e 100%);color:#101d32;box-shadow:0 4px 16px rgba(214,166,75,.28),inset 0 1px 0 rgba(255,255,255,.45);border:1px solid rgba(255,225,163,.55)}
+.brand strong{color:#f0c875;letter-spacing:.075em;text-shadow:0 1px 12px rgba(227,182,95,.14)}
+.brand small{color:#b8c5d7}
+.nav-label{color:#d4ad62;letter-spacing:.16em;font-weight:800}
+.nav-btn{color:#d4deeb;border:1px solid transparent;transition:background .18s ease,color .18s ease,border-color .18s ease}
+.nav-btn:hover{background:rgba(255,255,255,.075);color:#fff}
+.nav-btn.active{background:linear-gradient(100deg,rgba(208,158,69,.23),rgba(208,158,69,.07));color:#ffe0a0;border-color:rgba(227,182,95,.25);box-shadow:inset 3px 0 #e5b95f,0 4px 14px rgba(0,0,0,.12)}
+.nav-icon{color:#e2b65e}
+.sidebar-foot{border-top:1px solid rgba(227,182,95,.25);color:#aebdd0}
+.main{background:transparent}
+.topbar{background:linear-gradient(100deg,#102441 0%,#173353 100%);border-bottom:1px solid rgba(227,182,95,.35);box-shadow:0 5px 18px rgba(5,18,36,.12)}
+.top-title{color:#f0ca7d}.crumb{color:#c0ccdc}
+.menu-toggle{background:rgba(255,255,255,.1);color:#f0ca7d;border:1px solid rgba(227,182,95,.3)}
+.status-pill{background:rgba(44,157,112,.18);color:#a9e5c8;border:1px solid rgba(91,190,145,.28)}
+.avatar{background:linear-gradient(145deg,#f5d58a,#c28c35);color:#17243a}
+.content{background:transparent}
+.page-head h1{color:#e7bd6c;text-shadow:0 2px 12px rgba(4,15,31,.18)}
+.page-head p{color:#d6dfeb}
+.card{border-color:#d9e1eb;box-shadow:0 10px 26px rgba(9,28,52,.08)}
+.section-title{color:#17304f}
+.metric-icon{background:linear-gradient(145deg,#fff4d9,#f4e1b7);color:#98671f;border:1px solid #ecd39e}
+.btn.primary{background:linear-gradient(135deg,#e4bd70,#b9842e);border-color:#c18d39;color:#15243b;box-shadow:0 3px 10px rgba(159,111,35,.18)}
+.btn.primary:hover{filter:brightness(1.04)}
+.btn.dark{background:#102744;border-color:#102744;color:#f2d18d}
+.field input:focus,.field select:focus,.field textarea:focus,.toolbar input:focus{border-color:#c18d39;box-shadow:0 0 0 3px rgba(225,184,102,.2)}
+.tab.active{background:#fff4d9;border-color:#dfbd7c;color:#805719}
+.bar span{background:linear-gradient(90deg,#b7802d,#e5bd70)}
+.contact-card a{color:#94651f}.footer{color:#7b8798}
+@media(max-width:700px){
+  /* Permanent compact left navigation rail on mobile. */
+  .sidebar{width:68px;transform:none;padding:14px 7px;overflow-x:hidden}
+  .brand{justify-content:center;padding:3px 0 16px}
+  .brand-mark{width:43px;height:43px;flex:0 0 43px}
+  .brand>div:last-child{display:none}
+  .nav-label,.sidebar-foot{display:none}
+  .nav-btn{width:100%;min-height:43px;padding:9px 0;justify-content:center;gap:0;font-size:0;border-radius:9px}
+  .nav-icon{width:auto;font-size:19px;line-height:1}
+  .main{margin-left:68px;width:calc(100% - 68px)}
+  .menu-toggle{display:none}
+  .mobile-overlay{display:none!important}
+  .topbar{padding:0 11px}
+  .top-title{font-size:11px}
+  .top-actions{gap:5px}
+  .content{padding:17px 10px 34px}
+}
+@media(max-width:430px){.grid,.grid.two,.grid.three{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
